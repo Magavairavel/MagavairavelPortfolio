@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Magavairavel B</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+   <style>
+    /* Popup Background */
+    .popup {
+      display: none; /* hidden by default */
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.7);
+      justify-content: center;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    /* Popup Box */
+    .popup-content {
+      background: #04301f; /* dark green */
+      color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 500px;
+      text-align: center;
+      border: 3px solid #2ecc71;
+      box-shadow: 0 0 25px #2ecc71;
+      position: relative;
+    }
+
+    /* Close Button */
+    .close {
+      position: absolute;
+      top: 10px;
+      right: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      color: #2ecc71;
+      cursor: pointer;
+    }
+    .close:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>  
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <h2 class="logo">Port<span>folio</span></h2>
+      
+      <!-- Hamburger Menu Icon -->
+      <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <!-- Nav Links -->
+      <ul id="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><nav>
+    <ul>
+      <li><a href="#" id="about-link">About</a></li>
+    </ul>
+  </nav></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="tel:+916374394723">Contact</a></li>
+      </ul>
+      <a href="C:\Users\pavithra-11435\Magal\Magavairavel CSE Resume.pdf" class="cv-btn">Download CV</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-left">
+    <img src="C:\Users\pavithra-11435\Magal\Maga-image.jpeg" alt="Profile" class="profile-img">
+    </div>
+    <div class="hero-right">
+      <h3>Hello, I'm</h3>
+      <h1>Magavairavel</h1>
+      <h2>Aspiring <span class="highlight">FullStack Developer</span></h2>
+      <p>Proficient in Python, JAVA, C, HTML, CSS, JavaScript and SQL!!</p>
+
+      <!-- Social Links -->
+       <!-- Buttons -->
+      <div class="buttons">
+        <a href="tel:+916374394723" class="btn contact">Contact Me</a>
+        
+      </div>
+      <p> </p>
+      <p>For Anyother Queries CONNECT-ME from the below,</p>
+      <div class="social-icons">
+        
+        <a href="mailto:magavairavel@gmail.com"><i class="fas fa-envelope"></i></a>
+        <a href="https://www.linkedin.com/in/maga-vairavel-912070276/"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/vairavel_m24/?hl=ar"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/magal.magal.5055233"><i class="fab fa-facebook"></i></a>
+        <a href="https://github.com/Magavairavel"><i class="fab fa-github"></i></a>
+        <a href="https://t.snapchat.com/KiiDyctk"><i class="fab fa-snapchat"></i></a>
+      </div>
+
+      
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="stat-box">
+      <h2>2000+</h2>
+      <p> Programmings Solved in Skillrack</p>
+    </div>
+    <div class="stat-box">
+      <h2>200+</h2>
+      <p> Programmings Solved in Leetcode</p>
+    </div>
+    <div class="stat-box">
+      <h2>20+</h2>
+      <p>Projects completed</p>
+    </div>
+    <div class="stat-box">
+      <h2>2+</h2>
+      <p>Internships experience</p>
+    </div>
+  </section>
+
+<script src="script.js"></script>
+<div id="about-popup" class="popup">
+    <div class="popup-content">
+      <span class="close" id="close-popup">&times;</span>
+      <h2>About Me</h2>
+      <p>
+        Hello! I’m Magavairavel from Jedarpalayam in Namakkal. I'm currently pursuing Department of CSE in Sri Sairam Institutions and completed my schoolings in Sun Stars higher secondary school in namakkal. i have a strong interest in software development and strong in Python and Java programmings. beyond Academics,I love editing and craze on Cinema, Cricket, Travel.
+      </p>
+    </div>
+  </div>
+  <script>
+    const aboutLink = document.getElementById("about-link");
+    const aboutPopup = document.getElementById("about-popup");
+    const closePopup = document.getElementById("close-popup");
+
+    // Open popup
+    aboutLink.addEventListener("click", (e) => {
+      e.preventDefault();
+      aboutPopup.style.display = "flex";
+    });
+
+    // Close popup when clicking ×
+    closePopup.addEventListener("click", () => {
+      aboutPopup.style.display = "none";
+    });
+
+    // Close popup when clicking outside
+    window.addEventListener("click", (e) => {
+      if (e.target === aboutPopup) {
+        aboutPopup.style.display = "none";
+      }
+    });
+  </script>
+
+</body>
+</html>
